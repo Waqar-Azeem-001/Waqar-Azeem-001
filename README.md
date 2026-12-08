@@ -65,6 +65,37 @@ I build **WordPress websites, online stores and custom dashboards** that people 
 
 ---
 
+## 🌐 WordPress & e-commerce work
+
+<b>132 live websites in 9 countries</b> · real estate, construction, healthcare, education, automotive, accounting and online stores
+
+<table>
+<tr>
+<td valign="top" width="33%">🇸🇦 <a href="https://insightss.co/"><b>Insights KSA</b></a><br/><sub>Bilingual accounting firm site</sub></td>
+<td valign="top" width="33%">🇸🇦 <a href="https://dentelle.sa/"><b>Dentelle Riyadh</b></a><br/><sub>Arabic RTL Shopify store</sub></td>
+<td valign="top" width="33%">🇸🇦 <a href="https://element8.sa/"><b>Element8 Riyadh</b></a><br/><sub>Agency website</sub></td>
+</tr>
+<tr>
+<td valign="top" width="33%">🇦🇪 <a href="https://gargashauto.ae/"><b>Gargash Auto</b></a><br/><sub>Automotive, Dubai</sub></td>
+<td valign="top" width="33%">🇦🇪 <a href="https://lavistainteriors.com/"><b>La Vista Interiors</b></a><br/><sub>Interior design, Dubai</sub></td>
+<td valign="top" width="33%">🇦🇪 <a href="https://bestaxca.com/"><b>Bestax Chartered Accountants</b></a><br/><sub>Accounting, Dubai</sub></td>
+</tr>
+<tr>
+<td valign="top" width="33%">🇬🇧 <a href="https://shopsolutionsmidlands.co.uk/"><b>Shop Solutions Midlands</b></a><br/><sub>WooCommerce B2B shop</sub></td>
+<td valign="top" width="33%">🇺🇸 <a href="https://53w53.com/"><b>53 West 53</b></a><br/><sub>Luxury condos, Manhattan</sub></td>
+<td valign="top" width="33%">🇵🇰 <a href="https://ittefaqgroup.pk/"><b>Ittefaq Group</b></a><br/><sub>Real estate group</sub></td>
+</tr>
+<tr>
+<td valign="top" width="33%">🇦🇺 <a href="https://logitrain.com.au/"><b>Logitrain</b></a><br/><sub>Training courses (45-site network)</sub></td>
+<td valign="top" width="33%">🌍 <a href="https://kryptomind.com/"><b>KryptoMind</b></a><br/><sub>Blockchain company</sub></td>
+<td valign="top" width="33%">🇵🇰 <a href="https://techstore.pk/"><b>Techstore</b></a><br/><sub>WooCommerce store</sub></td>
+</tr>
+</table>
+
+➡️ More live sites, filterable by country, on my **[portfolio](https://waqar-azeem-001.github.io/portfolio/#web)**.
+
+---
+
 ## 📌 Featured dashboard projects
 
 <table>
