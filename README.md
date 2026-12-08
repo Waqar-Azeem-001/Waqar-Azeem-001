@@ -71,24 +71,24 @@ I build **WordPress websites, online stores and custom dashboards** that people 
 
 <table>
 <tr>
-<td valign="top" width="33%">🇸🇦 <a href="https://insightss.co/"><b>Insights KSA</b></a><br/><sub>Bilingual accounting firm site</sub></td>
-<td valign="top" width="33%">🇸🇦 <a href="https://dentelle.sa/"><b>Dentelle Riyadh</b></a><br/><sub>Arabic RTL Shopify store</sub></td>
-<td valign="top" width="33%">🇸🇦 <a href="https://element8.sa/"><b>Element8 Riyadh</b></a><br/><sub>Agency website</sub></td>
+<td valign="top" width="33%">🇸🇦 <a href="https://insightss.co/"><b>Insights KSA</b></a><br/><sub>Bilingual Arabic / English website for a Riyadh accounting firm</sub></td>
+<td valign="top" width="33%">🇸🇦 <a href="https://dentelle.sa/"><b>Dentelle Riyadh</b></a><br/><sub>Arabic RTL Shopify fashion store for the Saudi market</sub></td>
+<td valign="top" width="33%">🇸🇦 <a href="https://element8.sa/"><b>Element8 Riyadh</b></a><br/><sub>Website for the Riyadh office of a digital agency</sub></td>
 </tr>
 <tr>
-<td valign="top" width="33%">🇦🇪 <a href="https://gargashauto.ae/"><b>Gargash Auto</b></a><br/><sub>Automotive, Dubai</sub></td>
-<td valign="top" width="33%">🇦🇪 <a href="https://lavistainteriors.com/"><b>La Vista Interiors</b></a><br/><sub>Interior design, Dubai</sub></td>
-<td valign="top" width="33%">🇦🇪 <a href="https://bestaxca.com/"><b>Bestax Chartered Accountants</b></a><br/><sub>Accounting, Dubai</sub></td>
+<td valign="top" width="33%">🇦🇪 <a href="https://gargashauto.ae/"><b>Gargash Auto</b></a><br/><sub>Website for a Dubai automotive dealer and service brand</sub></td>
+<td valign="top" width="33%">🇦🇪 <a href="https://lavistainteriors.com/"><b>La Vista Interiors</b></a><br/><sub>Portfolio and services website for a Dubai interior designer</sub></td>
+<td valign="top" width="33%">🇦🇪 <a href="https://bestaxca.com/"><b>Bestax Chartered Accountants</b></a><br/><sub>Services website for a chartered accountancy firm in Dubai</sub></td>
 </tr>
 <tr>
-<td valign="top" width="33%">🇬🇧 <a href="https://shopsolutionsmidlands.co.uk/"><b>Shop Solutions Midlands</b></a><br/><sub>WooCommerce B2B shop</sub></td>
-<td valign="top" width="33%">🇺🇸 <a href="https://53w53.com/"><b>53 West 53</b></a><br/><sub>Luxury condos, Manhattan</sub></td>
-<td valign="top" width="33%">🇵🇰 <a href="https://ittefaqgroup.pk/"><b>Ittefaq Group</b></a><br/><sub>Real estate group</sub></td>
+<td valign="top" width="33%">🇬🇧 <a href="https://shopsolutionsmidlands.co.uk/"><b>Shop Solutions Midlands</b></a><br/><sub>WooCommerce B2B shop for shop-fitting and shelving products</sub></td>
+<td valign="top" width="33%">🇺🇸 <a href="https://53w53.com/"><b>53 West 53</b></a><br/><sub>Website for a luxury condominium tower in Manhattan, New York</sub></td>
+<td valign="top" width="33%">🇵🇰 <a href="https://ittefaqgroup.pk/"><b>Ittefaq Group</b></a><br/><sub>Corporate website for a Pakistani real estate and development group</sub></td>
 </tr>
 <tr>
-<td valign="top" width="33%">🇦🇺 <a href="https://logitrain.com.au/"><b>Logitrain</b></a><br/><sub>Training courses (45-site network)</sub></td>
-<td valign="top" width="33%">🌍 <a href="https://kryptomind.com/"><b>KryptoMind</b></a><br/><sub>Blockchain company</sub></td>
-<td valign="top" width="33%">🇵🇰 <a href="https://techstore.pk/"><b>Techstore</b></a><br/><sub>WooCommerce store</sub></td>
+<td valign="top" width="33%">🇦🇺 <a href="https://logitrain.com.au/"><b>Logitrain</b></a><br/><sub>Australian training-course site, part of a 45-site network</sub></td>
+<td valign="top" width="33%">🌍 <a href="https://kryptomind.com/"><b>KryptoMind</b></a><br/><sub>Corporate website for a blockchain and AI software company</sub></td>
+<td valign="top" width="33%">🇵🇰 <a href="https://techstore.pk/"><b>Techstore</b></a><br/><sub>WooCommerce store for POS systems and barcode hardware</sub></td>
 </tr>
 </table>
 
