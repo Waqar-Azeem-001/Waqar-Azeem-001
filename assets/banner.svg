@@ -30,12 +30,12 @@
   </g>
 
   <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
-    <text x="70" y="92" fill="#7FD1C3" font-size="18" font-weight="600" letter-spacing="3">DATA ANALYST · WEB DEVELOPER</text>
+    <text x="70" y="92" fill="#7FD1C3" font-size="18" font-weight="600" letter-spacing="3">WORDPRESS DEVELOPER · CUSTOM DASHBOARDS</text>
     <text x="68" y="158" fill="#ffffff" font-size="62" font-weight="700">Waqar Azeem</text>
-    <text x="70" y="202" fill="#C9D6DC" font-size="22">Dashboards, reporting &amp; data tools for finance teams</text>
+    <text x="70" y="202" fill="#C9D6DC" font-size="22">WordPress sites, online stores &amp; custom dashboards</text>
     <g font-size="16" fill="#9FB3BC">
       <circle cx="76" cy="244" r="5" fill="#2BB39F"/><text x="90" y="250">Riyadh, Saudi Arabia</text>
-      <text x="290" y="250">Power BI · SQL · Python · Excel · JavaScript</text>
+      <text x="290" y="250">WordPress · WooCommerce · PHP · JavaScript · SQL</text>
     </g>
   </g>
 </svg>
