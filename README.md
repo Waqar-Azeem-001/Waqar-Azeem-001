@@ -10,7 +10,7 @@ I build **WordPress websites, online stores and custom dashboards** that people 
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-1E7F74?style=for-the-badge&logo=googlechrome&logoColor=white)](https://waqar-azeem-001.github.io/portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/waqar-azeem)
-[![CV](https://img.shields.io/badge/Download_CV-14263A?style=for-the-badge&logo=readthedocs&logoColor=white)](https://waqar-azeem-001.github.io/portfolio/Waqar-Azeem-CV-Data-Analyst.pdf)
+[![CV](https://img.shields.io/badge/Download_CV-14263A?style=for-the-badge&logo=readthedocs&logoColor=white)](https://waqar-azeem-001.github.io/portfolio/Waqar-Azeem-CV-WordPress-Developer.pdf)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:waqarazeem54@gmail.com)
 
 </div>
